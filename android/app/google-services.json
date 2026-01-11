@@ -1,0 +1,98 @@
+{
+  "project_info": {
+    "project_number": "562146780860",
+    "project_id": "faldyauthapp-5777f",
+    "storage_bucket": "faldyauthapp-5777f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:562146780860:android:8933afb21f65289c1112b9",
+        "android_client_info": {
+          "package_name": "com.example.chicken_food"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "562146780860-ail9vkhpoe2bpvcj37gc10pidfrag6of.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.chicken_food",
+            "certificate_hash": "268d7374ea083e9651633c6777d4a4046338cca1"
+          }
+        },
+        {
+          "client_id": "562146780860-qm0nerpoh2q9ps9j0ah883e7nio5gp5k.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDkRJYQJMbpEn-LpD0JCqqiYFXjHBfhCT8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "562146780860-qm0nerpoh2q9ps9j0ah883e7nio5gp5k.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "562146780860-hshg9gvu03bckomlfn6300ribhg2tq7m.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.chickenFood"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:562146780860:android:f7d5ae28cc51061f1112b9",
+        "android_client_info": {
+          "package_name": "com.example.firebase"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "562146780860-3cb4a5ds8jparqoia1pb4lo7eokutk2n.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.firebase",
+            "certificate_hash": "268d7374ea083e9651633c6777d4a4046338cca1"
+          }
+        },
+        {
+          "client_id": "562146780860-qm0nerpoh2q9ps9j0ah883e7nio5gp5k.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDkRJYQJMbpEn-LpD0JCqqiYFXjHBfhCT8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "562146780860-qm0nerpoh2q9ps9j0ah883e7nio5gp5k.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "562146780860-hshg9gvu03bckomlfn6300ribhg2tq7m.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.chickenFood"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
